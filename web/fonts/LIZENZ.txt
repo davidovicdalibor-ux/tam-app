@@ -1,0 +1,3 @@
+Schriften: Inter (The Inter Project Authors) und Plus Jakarta Sans (Tokotype).
+Beide stehen unter der SIL Open Font License 1.1 (https://openfontlicense.org) und dürfen frei verwendet werden.
+Sie liegen hier auf dem eigenen Server, damit beim Besuch keine Daten an Google Fonts gehen (DSGVO).

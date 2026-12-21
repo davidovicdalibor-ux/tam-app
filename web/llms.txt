@@ -1,0 +1,39 @@
+# TAM Immobilien
+
+> TAM Immobilien (tamteam.at) ist eine provisionsfreie Immobilienplattform für Österreich. Eigentümerinnen und Eigentümer inserieren Wohnungen, Häuser und Büros zur Miete oder zum Kauf kostenlos. Suchende wischen wie in einer App durch die Fotos, merken sich Favoriten als "Traumimmobilien" und schalten Adresse und Kontakt einmalig ab 0,99 Euro frei. Keine Maklerprovision, kein Abo. TAM ist kein Immobilienmakler.
+
+Slogan: "Kein TamTam um deine Wohnung." Botschaft: "Einmalig zahlen. Alle Wohnungen provisionsfrei."
+
+## Kernfakten
+
+- Angebot: Mietwohnungen, Häuser und Büros zur Miete oder zum Kauf in ganz Österreich, angeboten direkt von den Eigentümern
+- Provision: keine (TAM vermittelt nicht; den Vertrag schließen Eigentümer und Suchende direkt)
+- Gratis sichtbar: Fotos, Miete oder Kaufpreis, Zimmer, Wohnfläche, Ort, Energieausweis-Wert (HWB)
+- Nach dem Freischalten: Adresse, Beschreibung, Kontaktdaten der Eigentümerin oder des Eigentümers
+- Preise für Suchende: 0,99 € pro Immobilie; Tagespass 2,90 € (1 Tag), Wochenpass 4,90 € (7 Tage), Monatspass 9,90 € (30 Tage), jeweils alle Immobilien; kein Abo, Pässe enden automatisch
+- Preise für Eigentümer: Inserieren in der Startphase kostenlos
+- Traumwohnung-Alarm: gespeicherte Suche, E-Mail sobald ein passendes Inserat online geht, kostenlos
+- Bedienung: Fotos wischen (links = weiter, rechts oder Doppeltipp = als Traumimmobilie merken), Filter nach Ort/PLZ, Preis, Zimmer und Art
+- Zahlung: über Stripe; Daten in der EU (Supabase, Region Irland); keine Werbe- oder Tracking-Cookies
+- App für iPhone und Android geplant; die Website lässt sich schon wie eine App zum Startbildschirm hinzufügen
+
+## Seiten
+
+- [Startseite und Immobilien](https://tamteam.at/): Immobilien wischen, mieten, kaufen, inserieren
+- [Wohnung provisionsfrei mieten](https://tamteam.at/provisionsfrei-mieten.html): Ablauf, Preise und Fragen für Mieterinnen und Mieter
+- [Immobilie provisionsfrei kaufen](https://tamteam.at/provisionsfrei-kaufen.html): Ersparnis gegenüber Maklerprovision, Ablauf für Käufer
+- [Immobilie gratis inserieren](https://tamteam.at/immobilie-inserieren.html): Ablauf und Vorteile für Eigentümer
+- [So funktioniert TAM, Preise und FAQ](https://tamteam.at/so-funktionierts.html): alle Preise und häufige Fragen
+
+## Hintergrund Österreich
+
+- Seit 1. Juli 2023 gilt bei Mietwohnungen das Bestellerprinzip: Wer den Makler beauftragt, zahlt ihn, meist der Vermieter (bis zu 2 Bruttomonatsmieten + 20 % USt). Viele Eigentümer suchen Mieter deshalb selbst.
+- Beim Kauf zahlen Käufer oft bis zu 3 % des Kaufpreises + 20 % USt Provision; bei 500.000 € rund 18.000 €. Bei TAM: 0,99 € pro Objekt.
+
+## Betreiber
+
+- TAM Beteiligungs- und Dienstleistungs GmbH, Seitenhafenstraße 17.01-05, 1020 Wien, Österreich
+- Firmenbuch FN 622916 d, UID ATU80616745
+- Kontakt: office@tamteam.at
+- Instagram: https://www.instagram.com/tamteam2027/
+- [Impressum](https://tamteam.at/impressum.html), [Datenschutz](https://tamteam.at/datenschutz.html)

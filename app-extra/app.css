@@ -1,0 +1,7 @@
+/* Nur in der App: Platz für Statusleiste/Notch oben, keine Text-Auswahl beim Wischen */
+html.app .top{padding-top:calc(8px + env(safe-area-inset-top,0px))}
+html.app body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;overscroll-behavior-y:none}
+html.app input,html.app textarea,html.app [contenteditable]{-webkit-user-select:text;user-select:text}
+html.app #det>.x{top:calc(12px + env(safe-area-inset-top,0px))}
+html.app .hello{padding-top:calc(24px + env(safe-area-inset-top,0px))}
+html.app body>header{padding-top:env(safe-area-inset-top,0px)}

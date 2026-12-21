@@ -1,0 +1,23 @@
+{
+  "name": "tam-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TAM Immobilien – App für Android und iOS (Capacitor)",
+  "scripts": {
+    "www": "node scripts/build-www.mjs",
+    "sync": "node scripts/build-www.mjs && npx cap sync",
+    "icons": "npx capacitor-assets generate --iconBackgroundColor '#1F6FD0' --splashBackgroundColor '#1F6FD0'"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.2.0",
+    "@capacitor/app": "^9.0.2",
+    "@capacitor/browser": "^9.0.2",
+    "@capacitor/core": "^9.2.0",
+    "@capacitor/ios": "^9.2.0",
+    "@capacitor/splash-screen": "^9.0.2"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^4.0.0",
+    "@capacitor/cli": "^9.2.0"
+  }
+}

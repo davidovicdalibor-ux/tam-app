@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">TAM Immobilien</string>
+    <string name="title_activity_main">TAM Immobilien</string>
+    <string name="package_name">at.tamteam.app</string>
+    <string name="custom_url_scheme">at.tamteam.app</string>
+</resources>

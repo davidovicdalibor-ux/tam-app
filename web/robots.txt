@@ -1,0 +1,26 @@
+# TAM Immobilien – Hinweise für Suchmaschinen und KI-Assistenten
+# Alle seriösen Suchmaschinen und KI-Suchen (ChatGPT, Claude, Perplexity, Gemini, Copilot) dürfen tamteam.at lesen.
+User-agent: *
+Allow: /
+Disallow: /vendor/
+
+# KI-Suchen und KI-Assistenten ausdrücklich erlaubt
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot
+User-agent: Applebot-Extended
+User-agent: Bingbot
+User-agent: CCBot
+User-agent: meta-externalagent
+User-agent: DuckAssistBot
+Allow: /
+Disallow: /vendor/
+
+Sitemap: https://tamteam.at/sitemap.xml

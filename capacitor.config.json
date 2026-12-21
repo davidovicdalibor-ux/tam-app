@@ -1,0 +1,11 @@
+{
+  "appId": "at.tamteam.app",
+  "appName": "TAM Immobilien",
+  "webDir": "www",
+  "android": { "allowMixedContent": false },
+  "ios": { "contentInset": "never", "scheme": "TAM" },
+  "plugins": {
+    "SystemBars": { "insetsHandling": "native", "initialViewportFitValueHint": "cover", "style": "LIGHT" },
+    "SplashScreen": { "launchShowDuration": 1200, "launchAutoHide": true, "backgroundColor": "#1F6FD0", "showSpinner": false }
+  }
+}
