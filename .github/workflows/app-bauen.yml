@@ -25,7 +25,7 @@ jobs:
           path: android/app/build/outputs/apk/debug/app-debug.apk
 
   ios:
-    runs-on: macos-latest
+    runs-on: macos-15
     env:
       HAS_APPLE: ${{ secrets.ASC_KEY_P8 != '' }}
     steps:
