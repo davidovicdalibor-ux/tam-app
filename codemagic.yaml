@@ -1,0 +1,35 @@
+# Cloud-Bau der iPhone-App bei Codemagic (https://codemagic.io), falls GitHub keinen Mac bereitstellt.
+# Einmalig in Codemagic: Teams → Integrations → "Developer Portal" mit dem App-Store-Connect-API-Schlüssel
+# verbinden und als Namen "TAM" vergeben. Dann diesen Ablauf "TAM iPhone → TestFlight" starten.
+workflows:
+  ios-testflight:
+    name: TAM iPhone → TestFlight
+    max_build_duration: 60
+    instance_type: mac_mini_m2
+    integrations:
+      app_store_connect: TAM
+    environment:
+      ios_signing:
+        distribution_type: app_store
+        bundle_identifier: at.tamteam.app
+      node: 24
+      xcode: latest
+    scripts:
+      - name: Abhängigkeiten
+        script: npm ci
+      - name: App-Inhalt aus der Website bauen
+        script: node scripts/build-www.mjs web && npx cap sync ios
+      - name: Signierung einrichten
+        script: xcode-project use-profiles --project ios/App/App.xcodeproj
+      - name: iPhone-App bauen
+        script: |
+          xcode-project build-ipa \
+            --project ios/App/App.xcodeproj \
+            --scheme App \
+            --archive-xcargs "CURRENT_PROJECT_VERSION=$BUILD_NUMBER"
+    artifacts:
+      - build/ios/ipa/*.ipa
+    publishing:
+      app_store_connect:
+        auth: integration
+        submit_to_testflight: true
